@@ -1,0 +1,85 @@
+﻿Exercícios de Nível Fácil
+Cadastro de Alunos de uma Escola: Registro de informações básicas dos alunos.
+ Requisitos Funcionais 
+1. 01: O sistema deve permitir o cadastro de novos alunos, incluindo nome, data de nascimento, série e turno.
+
+2. 02: O sistema deve permitir editar os dados de um aluno existente.
+
+3. 03: O sistema deve permitir listar todos os alunos cadastrados.
+
+4. 04: O sistema deve permitir buscar alunos por nome, série ou turno.
+
+5. 05: O sistema deve permitir remover um aluno do cadastro.
+
+
+
+ Requisitos Não Funcionais (RNF)
+   1. 01: O sistema deve armazenar os dados dos alunos em formato JSON ou em um banco de dados relacional.
+
+   2. 02: O código do sistema deve ser organizado, legível e comentado, facilitando a manutenção.
+
+
+DER
+Entidade: Aluno
+Atributos:
+ id (PK, Inteiro),    nome (Texto),    data_nascimento (Data),    serie (Texto), turno (Texto),    turma_id (FK, Inteiro)
+
+
+Entidade: Turma
+Atributos:
+ id (PK, Inteiro),
+nome (Texto),
+ano_letivo (Inteiro)
+
+
+
+
+EXERCICIO NIVEL MÉDIO
+Sistema de Gerenciamento de Projetos (Estilo Trello): Quadros, listas, cartões, membros e atribuições.
+ Requisitos Funcionais 
+01: O sistema deve permitir criar, listar e deletar quadros.
+
+02: O sistema deve permitir criar, listar, atualizar e deletar listas dentro dos quadros.
+
+03: O sistema deve permitir criar, listar, atualizar e deletar cartões dentro das listas.
+
+04: O sistema deve permitir cadastrar membros e atribuí-los a cartões.
+
+05: O sistema deve permitir visualizar os membros atribuídos a um cartão.
+Requisitos Não Funcionais 
+            01: O sistema deve responder as requisições em menos de 1 segundo.
+
+            02: O código deve ser claro, organizado e comentado para facilitar manutenção
+DER
+           Entidade: Quadro
+Atributos:
+id (PK, Inteiro),
+titulo (Texto),
+descricao (Texto)
+        Entidade: Lista
+Atributos:
+id (PK, Inteiro),
+titulo (Texto),
+quadro_id (FK, Inteiro)
+
+
+
+
+
+
+Entidade: Cartao
+Atributos:
+id (PK, Inteiro),
+titulo (Texto),
+descricao (Texto),
+lista_id (FK, Inteiro)
+Entidade: Membro
+Atributos:
+id (PK, Inteiro),
+nome (Texto),
+email (Texto)
+Entidade: Atribuicao (relaciona Membros e Cartões)
+Atributos:
+id (PK, Inteiro),
+cartao_id (FK, Inteiro),
+membro_id (FK, Inteiro)
